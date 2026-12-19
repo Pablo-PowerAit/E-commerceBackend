@@ -1,0 +1,2 @@
+export const dynamic = "force-dynamic";
+export function GET() { return Response.json({ status: "ok", mode: process.env.SERVICES_MODE || "mock", endpoints: ["POST /api/auth", "POST /api/auth/token", "GET/PATCH /api/me", "PATCH /api/me/address", "GET /api/me/orders", "GET /api/search", "GET /api/products/{id}", "POST /api/order?productId={id}", "GET /api/order/{orderId}", "POST /api/ipn/mercadopago", "GET /api/sync"] }); }

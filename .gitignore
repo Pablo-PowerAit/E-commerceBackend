@@ -1,0 +1,17 @@
+node_modules
+.next
+.env*
+!.env.example
+.npm-cache
+*.tsbuildinfo
+.vercel
+coverage
+out
+build
+*.log
+*.pem
+*.key
+.DS_Store
+/AGENTS.md
+/MEMORY.md
+/next-env.d.ts
